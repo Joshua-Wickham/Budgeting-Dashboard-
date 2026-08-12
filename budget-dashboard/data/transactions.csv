@@ -1,0 +1,103 @@
+transaction_id,date,category,type,amount
+TX0017,2026-03-01,Entertainment,Expense,29.12
+TX0012,2026-03-02,Dining Out,Expense,13.32
+TX0006,2026-03-10,Utilities,Expense,44.71
+TX0008,2026-03-13,Transportation,Expense,155.27
+TX0014,2026-03-15,Subscriptions,Expense,10.6
+TX0003,2026-03-17,Rent,Expense,1200.0
+TX0004,2026-03-17,Groceries,Expense,143.47
+TX0011,2026-03-17,Dining Out,Expense,10.79
+TX0001,2026-03-18,Paycheck,Income,1980.95
+TX0007,2026-03-18,Utilities,Expense,47.09
+TX0015,2026-03-19,Insurance,Expense,100.0
+TX0005,2026-03-20,Groceries,Expense,172.58
+TX0009,2026-03-20,Dining Out,Expense,44.33
+TX0010,2026-03-20,Dining Out,Expense,44.13
+TX0013,2026-03-20,Subscriptions,Expense,27.59
+TX0016,2026-03-21,Entertainment,Expense,43.74
+TX0002,2026-03-25,Paycheck,Income,2142.75
+TX0022,2026-04-01,Utilities,Expense,65.64
+TX0025,2026-04-01,Dining Out,Expense,13.51
+TX0026,2026-04-01,Dining Out,Expense,54.48
+TX0027,2026-04-02,Dining Out,Expense,21.21
+TX0024,2026-04-10,Transportation,Expense,124.06
+TX0021,2026-04-11,Groceries,Expense,391.56
+TX0031,2026-04-11,Subscriptions,Expense,11.75
+TX0032,2026-04-11,Subscriptions,Expense,5.87
+TX0019,2026-04-14,Paycheck,Income,2061.92
+TX0033,2026-04-14,Insurance,Expense,100.0
+TX0018,2026-04-15,Paycheck,Income,2064.98
+TX0029,2026-04-19,Subscriptions,Expense,9.2
+TX0028,2026-04-23,Dining Out,Expense,34.67
+TX0034,2026-04-23,Entertainment,Expense,37.5
+TX0023,2026-04-25,Utilities,Expense,43.51
+TX0030,2026-04-25,Subscriptions,Expense,11.29
+TX0020,2026-04-27,Rent,Expense,1200.0
+TX0043,2026-05-01,Transportation,Expense,77.42
+TX0047,2026-05-01,Insurance,Expense,100.0
+TX0035,2026-05-02,Paycheck,Income,1840.42
+TX0049,2026-05-03,Entertainment,Expense,9.85
+TX0045,2026-05-04,Dining Out,Expense,87.39
+TX0038,2026-05-07,Groceries,Expense,169.74
+TX0046,2026-05-07,Subscriptions,Expense,59.57
+TX0040,2026-05-13,Utilities,Expense,60.96
+TX0048,2026-05-13,Entertainment,Expense,42.65
+TX0041,2026-05-14,Utilities,Expense,45.83
+TX0036,2026-05-16,Paycheck,Income,1985.98
+TX0037,2026-05-18,Rent,Expense,1200.0
+TX0044,2026-05-20,Dining Out,Expense,39.67
+TX0050,2026-05-21,Entertainment,Expense,15.71
+TX0039,2026-05-25,Groceries,Expense,223.53
+TX0042,2026-05-26,Transportation,Expense,30.04
+TX0068,2026-06-03,Entertainment,Expense,35.2
+TX0062,2026-06-04,Dining Out,Expense,128.51
+TX0054,2026-06-05,Groceries,Expense,104.12
+TX0055,2026-06-06,Groceries,Expense,105.83
+TX0058,2026-06-06,Utilities,Expense,76.27
+TX0067,2026-06-06,Entertainment,Expense,14.54
+TX0063,2026-06-09,Subscriptions,Expense,21.55
+TX0056,2026-06-10,Groceries,Expense,93.86
+TX0060,2026-06-13,Transportation,Expense,84.96
+TX0066,2026-06-16,Entertainment,Expense,34.41
+TX0059,2026-06-18,Utilities,Expense,76.97
+TX0053,2026-06-19,Rent,Expense,1200.0
+TX0051,2026-06-20,Paycheck,Income,1897.21
+TX0052,2026-06-20,Paycheck,Income,1947.47
+TX0061,2026-06-20,Transportation,Expense,100.58
+TX0064,2026-06-23,Insurance,Expense,100.0
+TX0057,2026-06-27,Groceries,Expense,107.92
+TX0065,2026-06-27,Entertainment,Expense,13.35
+TX0079,2026-07-01,Dining Out,Expense,81.94
+TX0081,2026-07-01,Subscriptions,Expense,19.5
+TX0073,2026-07-03,Groceries,Expense,199.9
+TX0082,2026-07-03,Subscriptions,Expense,14.64
+TX0077,2026-07-05,Transportation,Expense,37.38
+TX0084,2026-07-05,Insurance,Expense,100.0
+TX0075,2026-07-06,Utilities,Expense,28.68
+TX0072,2026-07-07,Groceries,Expense,216.74
+TX0074,2026-07-08,Utilities,Expense,40.38
+TX0071,2026-07-09,Rent,Expense,1200.0
+TX0078,2026-07-11,Transportation,Expense,101.28
+TX0080,2026-07-12,Dining Out,Expense,69.85
+TX0069,2026-07-16,Paycheck,Income,1850.56
+TX0076,2026-07-17,Utilities,Expense,36.07
+TX0085,2026-07-18,Entertainment,Expense,29.78
+TX0070,2026-07-20,Paycheck,Income,2023.75
+TX0083,2026-07-24,Subscriptions,Expense,13.1
+TX0086,2026-08-02,Paycheck,Income,1947.11
+TX0090,2026-08-03,Groceries,Expense,114.89
+TX0095,2026-08-03,Dining Out,Expense,13.79
+TX0102,2026-08-03,Entertainment,Expense,60.33
+TX0088,2026-08-05,Rent,Expense,1200.0
+TX0096,2026-08-09,Dining Out,Expense,43.57
+TX0093,2026-08-13,Transportation,Expense,159.99
+TX0091,2026-08-14,Groceries,Expense,141.41
+TX0099,2026-08-15,Subscriptions,Expense,15.92
+TX0101,2026-08-17,Insurance,Expense,100.0
+TX0092,2026-08-19,Utilities,Expense,166.35
+TX0094,2026-08-20,Dining Out,Expense,40.59
+TX0089,2026-08-22,Groceries,Expense,106.79
+TX0087,2026-08-24,Paycheck,Income,2160.08
+TX0097,2026-08-24,Dining Out,Expense,56.19
+TX0098,2026-08-24,Subscriptions,Expense,11.85
+TX0100,2026-08-27,Subscriptions,Expense,12.54
